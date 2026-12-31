@@ -13,7 +13,7 @@ npm run dev
 ```
 
 ## Estado real
-Este prototipo es frontend únicamente. No descarga modpacks ni inicia Minecraft todavía. Los botones de inicio e importación son demostrativos.
+Este prototipo ya tiene una aplicación de escritorio Tauri que puede abrir Prism Launcher y mostrar información local del equipo. El catálogo, la descarga de modpacks y su instalación desde CachoCraft todavía no están implementados. El workflow de Windows incluye el motor oficial de Prism en el instalador.
 
 ## Arquitectura prevista
 - React + TypeScript + Vite: interfaz.
