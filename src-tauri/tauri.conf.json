@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "CachoCraft",
+  "mainBinaryName": "CachoCraft",
+  "version": "0.3.0",
+  "identifier": "com.cachocraft.launcher",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [{
+      "title": "CachoCraft", "width": 1200, "height": 640,
+      "minWidth": 960, "minHeight": 600, "center": true,
+      "theme": "Dark", "backgroundColor": "#0e0d12"
+    }],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "resources": { "../prism/": "prism/" },
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "windows": { "nsis": { "installMode": "currentUser", "languages": ["Spanish"] } }
+  }
+}
